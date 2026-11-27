@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>우리들의 독서 모임</title>
+  <style>
+    :root {
+      --paper: #f5f1e8;
+      --card: #fffdf8;
+      --ink: #292b27;
+      --muted: #77796f;
+      --green: #526b58;
+      --line: #e5dfd2;
+      --accent: #c58b59;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Pretendard", "Noto Sans KR", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 25px 0; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 19px; }
+    .brand span { color: var(--green); }
+    .nav-note { color: var(--muted); font-size: 13px; }
+    .hero {
+      position: relative; overflow: hidden;
+      margin: 22px 0 34px; padding: clamp(38px, 7vw, 76px);
+      min-height: 320px; border-radius: 26px;
+      color: #fffdf8;
+      background: linear-gradient(115deg, rgba(35,48,39,.92), rgba(65,83,67,.82)),
+        radial-gradient(circle at 80% 20%, #a8a17d, #33483a 60%);
+    }
+    .hero:after {
+      content: "BOOKS"; position: absolute; right: -8px; bottom: -48px;
+      font-family: Georgia, serif; font-size: clamp(90px, 18vw, 210px);
+      font-weight: bold; color: rgba(255,255,255,.055); letter-spacing: -.08em;
+      pointer-events: none;
+    }
+    .eyebrow { color: #d8c5a7; font-size: 12px; letter-spacing: .18em; font-weight: 700; }
+    h1 { margin: 15px 0 12px; font-family: Georgia, "Noto Serif KR", serif; font-size: clamp(36px, 6vw, 62px); line-height: 1.15; letter-spacing: -.05em; }
+    .hero p { max-width: 510px; color: rgba(255,255,255,.8); margin: 0; font-size: 16px; }
+    .hero-tag { display: inline-block; margin-top: 28px; padding: 8px 13px; border: 1px solid rgba(255,255,255,.35); border-radius: 99px; font-size: 12px; color: #f2e8d7; }
+    main { padding-bottom: 70px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin: 42px 0 17px; }
+    .section-head h2 { margin: 0; font-family: Georgia, "Noto Serif KR", serif; font-size: 27px; letter-spacing: -.04em; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 13px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 25px; }
+    .empty {
+      min-height: 150px; display: grid; place-items: center; text-align: center;
+      border: 1px dashed #d5cebf; border-radius: 13px; padding: 25px; color: var(--muted);
+      background: rgba(245,241,232,.45);
+    }
+    .empty strong { display: block; color: var(--green); margin-bottom: 5px; font-size: 15px; }
+    .survey-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; }
+    .survey-panel h3 { margin: 0 0 6px; font-size: 18px; }
+    .survey-panel p { margin: 0; color: var(--muted); font-size: 14px; }
+    .survey-button {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 999px; background: var(--green);
+      color: white; text-decoration: none; font-size: 14px; font-weight: 700;
+      white-space: nowrap; transition: transform .2s, background .2s;
+    }
+    .survey-button:hover { transform: translateY(-2px); background: #405846; }
+    .quote { margin: 34px 0 0; padding: 25px 10px; text-align: center; color: var(--muted); font-family: Georgia, serif; font-size: 17px; }
+    footer { border-top: 1px solid var(--line); padding: 23px 0 35px; color: var(--muted); font-size: 12px; text-align: center; }
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      .nav-note { display: none; }
+      .hero { min-height: 290px; border-radius: 20px; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 5px; }
+      .panel { padding: 17px; }
+      .survey-panel { grid-template-columns: 1fr; }
+      .survey-button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="nav">
+      <div class="brand">READING <span>TOGETHER</span></div>
+      <div class="nav-note">책으로 만나고, 이야기로 이어지는 우리</div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero">
+      <div class="eyebrow">OUR READING CLUB</div>
+      <h1>우리들의<br>독서 모임</h1>
+      <p>한 권의 책에서 시작해 서로의 생각을 나누는 시간.<br>함께 읽고, 함께 기록하는 우리 모임의 공간입니다.</p>
+      <span class="hero-tag">MEMBERS · STORIES · BOOKS</span>
+    </section>
+
+    <main>
+      <section>
+        <div class="section-head">
+          <h2>모임 멤버</h2>
+          <p>우리 모임을 함께 만들어가는 사람들</p>
+        </div>
+        <div class="panel">
+          <div class="empty">
+            <div><strong>멤버 소개가 이곳에 들어갑니다</strong>이름, 사진, 한 줄 소개 등 원하는 구성으로 추가할 수 있어요.</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>함께 참여하기</h2>
+          <p>모임에 필요한 내용을 편하게 남겨주세요</p>
+        </div>
+        <div class="panel survey-panel">
+          <div>
+            <h3>독서 모임 가입 및 설문</h3>
+            <p>아래 버튼을 누르면 Google Forms 신청 페이지로 이동해 모임 참여 신청과 설문을 작성할 수 있습니다.</p>
+          </div>
+          <a class="survey-button" href="https://docs.google.com/forms/d/e/1FAIpQLSfNUEF8iOzoBad4Jzyw0aE0gfJ-TlL7o2X25jNPqpv5bFUG0Q/viewform" target="_blank" rel="noopener noreferrer" aria-label="독서 모임 구글 폼 열기">설문 참여하기 <span aria-hidden="true">&nbsp;→</span></a>
+        </div>
+      </section>
+
+      <div class="quote">“책을 읽는다는 것은, 다른 삶을 잠시 살아보는 일.”</div>
+    </main>
+  </div>
+
+  <footer>© OUR READING CLUB · 함께 읽는 즐거움</footer>
+</body>
+</html>
